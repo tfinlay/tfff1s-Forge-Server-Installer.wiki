@@ -5,7 +5,7 @@ Every Game of Minecraft has a server in the background. The Minecraft you see an
 eg. Moving forward or Placing Blocks. The server then responds by telling the client what to display for you eg. display this block or Display a Monster.
 
 Here's a handy Diagram:
-![Diagram](http://server-installer.weebly.com/uploads/2/0/2/4/20242643/2486158.jpg)
+![Useful Diagram](http://server-installer.weebly.com/uploads/2/0/2/4/20242643/2486158.jpg?408)
 
 ### What use is my own Minecraft Server?
 Minecraft Server's can be useful for a great many reasons. Mainly they are used as a way for people from different places to play Minecraft together. 
