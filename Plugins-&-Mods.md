@@ -1,4 +1,5 @@
 Mods:
+
 Mods are Add-ons for Minecraft that require to be installed on both Servers and Clients in order to work.
 Mods often add things such as new Items, Dimensions, Biomes, Blocks, Mobs etc. in to the game.
 
@@ -23,7 +24,9 @@ You can also try Googling a mod you want.
 
 
 Plugins:
+
 Plugins are Addons for Minecraft Servers that do not need to be installed on Clients. Plugins often add: Scoreboards, Minigames, NPCs, TimeLock etc.
+
 
 Plugins do not add: new blocks, new biomes, new items, new mods etc. - do add these you need to use mods.
 
