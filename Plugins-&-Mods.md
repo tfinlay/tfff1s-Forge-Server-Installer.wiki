@@ -54,6 +54,3 @@ Some handy places to find Plugins:
 [http://dev.bukkit.org/bukkit-plugins/](http://dev.bukkit.org/bukkit-plugins/)
 
 You can also try Googling for a feature you want on your server.
-
-##Notes:
-* Plugins can 
