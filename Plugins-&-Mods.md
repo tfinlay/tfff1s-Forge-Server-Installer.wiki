@@ -8,7 +8,9 @@ Mods are actually very easy to install. Here are some things to look for when in
 * Forge or Modloader - This doesn't really happen any more (almost all mods are for Forge now) but if you see a mod that uses Modloader then it won't work with your other, Forge mods.
 
 Installing mods on your server is pretty straight forward:
+
 1. Download your mod (checking the things on the list above)
+
 2. Drag and drop the mod in to the "mods" folder which is found inside the folder your server was installed in.
 
 Some Handy places to look for mods are:
@@ -29,5 +31,7 @@ Things to look out for when installing plugins:
 * Minecraft Version - The plugin needs to be compatible with your server's Minecraft Version in order to work.
 
 How to install a plugin on your server:
+
 1. Download the Plugin (checking for things from the list above)
+
 2. Drag and drop the downloaded plugin in to your server's "plugins" folder (located in the folder you installed your server in)
