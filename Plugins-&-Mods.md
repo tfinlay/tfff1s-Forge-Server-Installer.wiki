@@ -13,9 +13,10 @@ Installing mods on your server is pretty straight forward:
 
 Some Handy places to look for mods are:
 
-[http://www.curse.com/mc-mods/minecraft](http://www.curse.com/mc-mods/minecraft) or 
+[http://www.curse.com/mc-mods/minecraft](http://www.curse.com/mc-mods/minecraft)
 
 [http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods)
+
 You can also try googling a mod you want.
 
 Plugins:
