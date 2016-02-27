@@ -17,7 +17,17 @@ Some Handy places to look for mods are:
 
 [http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods)
 
-You can also try googling a mod you want.
+You can also try Googling a mod you want.
+
 
 Plugins:
-Plugins are 
+Plugins are Addons for Minecraft Servers that do not need to be installed on Clients. Plugins often add: Scoreboards, Minigames, NPCs, TimeLock etc.
+
+Plugins do not add: new blocks, new biomes, new items, new mods etc. - do add these you need to use mods.
+
+Things to look out for when installing plugins:
+* Minecraft Version - The plugin needs to be compatible with your server's Minecraft Version in order to work.
+
+How to install a plugin on your server:
+1. Download the Plugin (checking for things from the list above)
+2. Drag and drop the downloaded plugin in to your server's "plugins" folder (located in the folder you installed your server in)
