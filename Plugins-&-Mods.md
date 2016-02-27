@@ -12,7 +12,7 @@ Installing mods on your server is pretty straight forward:
 2. Drag and drop the mod in to the "mods" folder which is found inside the folder your server was installed in.
 
 Some Handy places to look for mods are:
-[http://www.curse.com/mc-mods/minecraft](http://www.curse.com/mc-mods/minecraft)
+[http://www.curse.com/mc-mods/minecraft](http://www.curse.com/mc-mods/minecraft) & 
 [http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods)
 You can also try googling a mod you want.
 
