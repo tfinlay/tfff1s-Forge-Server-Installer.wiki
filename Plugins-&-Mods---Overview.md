@@ -10,7 +10,7 @@ Mods only work on Forge Servers
 
 Mods are actually very easy to install. Here are some things to look for when installing mods to your server:
 * Minecraft Version - The version of the mod that you download must be for the version of Minecraft you're installing it on.
-* Compatibility with other mods - Some mods aren't compatible with each other, this means you can install one ore the other, not both at the same time.
+* Compatibility with other mods - Some mods aren't compatible with each other, this means you can install one or the other, not both at the same time.
 * Forge or Modloader - This doesn't really happen any more (almost all mods are for Forge now) but if you see a mod that uses Modloader then it won't work with your other, Forge mods.
 
 Installing mods on your server is pretty straight forward:
