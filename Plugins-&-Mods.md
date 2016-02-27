@@ -38,3 +38,11 @@ How to install a plugin on your server:
 1. Download the Plugin (checking for things from the list above)
 
 2. Drag and drop the downloaded plugin in to your server's "plugins" folder (located in the folder you installed your server in)
+
+Some handy places to find Plugins:
+
+[http://www.curse.com/bukkit-plugins/minecraft](http://www.curse.com/bukkit-plugins/minecraft)
+
+[http://dev.bukkit.org/bukkit-plugins/](http://dev.bukkit.org/bukkit-plugins/)
+
+You can also try Googling for a feature you want on your server.
