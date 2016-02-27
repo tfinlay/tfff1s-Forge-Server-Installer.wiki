@@ -12,5 +12,5 @@ Minecraft Server's can be useful for a great many reasons. Mainly they are used 
 Minecraft Server's can also be used to take a load off computers by essentially splitting the Minecraft game in half (this is mainly used in situations when there are so many mods installed that one computer can't handle it all).
 Additional Uses are:
 * Enabling the use of Plugins eg. Worldedit - very useful as a building tool.
-* Using Plugins to Prevent Griefs (people who destroy your work) from joining your game when you're trying to play with your friends.
+* Using Plugins to Prevent Griefers (people who destroy your work) from joining your game when you're trying to play with your friends.
 * So many more uses I haven't thought of. - Explore!
